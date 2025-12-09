@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap');
+        
+        body {
+            font-family: 'Uncial Antiqua', cursive;
+            background: linear-gradient(to bottom, #f4e4c1, #e8d4a8);
+            padding: 50px;
+            margin: 0;
+        }
+        .decree {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border: 5px solid #8b4513;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+        h1 {
+            text-align: center;
+            color: #8b0000;
+            font-size: 32px;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #8b4513;
+            padding-bottom: 10px;
+        }
+        .seal {
+            text-align: center;
+            font-size: 48px;
+            margin: 20px 0;
+        }
+        .field {
+            margin: 15px 0;
+            padding: 10px;
+            background: #fef9e7;
+            border-left: 4px solid #8b4513;
+        }
+        .label {
+            font-weight: bold;
+            color: #8b4513;
+        }
+        .signature {
+            text-align: right;
+            margin-top: 40px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="decree">
+        <div class="seal">👑</div>
+        <h1>Королевский Указ</h1>
+        
+        <div class="field">
+            <span class="label">Название:</span> {{ title }}
+        </div>
+        
+        <div class="field">
+            <span class="label">Сложность:</span> {{ difficulty }}
+        </div>
+        
+        <div class="field">
+            <span class="label">Награда:</span> {{ reward }} золотых
+        </div>
+        
+        <div class="field">
+            <span class="label">Описание:</span><br>
+            {{ description }}
+        </div>
+        
+        {% if deadline %}
+        <div class="field">
+            <span class="label">Срок выполнения:</span> {{ deadline }}
+        </div>
+        {% endif %}
+        
+        <div class="signature">
+            Издано: {{ created_at }}<br>
+            Его Величество, Король Приключений
+        </div>
+    </div>
+</body>
+</html>

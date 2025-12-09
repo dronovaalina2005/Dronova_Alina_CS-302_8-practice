@@ -1,0 +1,13 @@
+{
+  "current_xp": 30,
+  "current_level": "Ученик",
+  "achievements": [],
+  "statistics": {
+    "quests_created": 6,
+    "exports_pdf": 1,
+    "exports_docx": 1,
+    "maps_saved": 1,
+    "boss_defeated": false
+  },
+  "last_save": "2025-12-09T13:54:47.841656"
+}
